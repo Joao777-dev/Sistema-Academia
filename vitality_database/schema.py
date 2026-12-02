@@ -16,7 +16,7 @@ def tabela_alunos():
     )''')
     conexao.commit()
     conexao.close()
-
+    print(" TABELA CRIADA COM SUCESSO")
 
 def inserir_alunos(nome_usuario, data_nasc, cpf_usuario, tel_usuario):
     conexao = sqlite3.connect("vitality.db")
@@ -42,6 +42,7 @@ def tabela_professores():
     )''')
     conexao.commit()
     conexao.close()
+
 
 def inserir_professores(nome_usuario, data_nasc, cpf_usuario, tel_usuario):
     conexao = sqlite3.connect("vitality.db")
@@ -71,6 +72,7 @@ def tabela_matriculas():
     )''')
     conexao.commit()
     conexao.close()
+
 
 def inserir_matriculas(plano_aluno, aluno_id, data_matricula):
     conexao = sqlite3.connect("vitality.db")
