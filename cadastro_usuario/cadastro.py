@@ -4,9 +4,9 @@ from validacao_usuario.validacao import (
      validar_tel
 )
 def cadastro_usuario():
-    nome_usuario = input('NOME COMPLETO: ')
-    while not nome_usuario: 
-        nome_usuario = input('NOME COMPLETO: ').upper()
+    nome_usuario = input('NOME COMPLETO: ').title()
+    while not nome_usuario:
+        nome_usuario = input('NOME COMPLETO: ').title()
 
     while True:
         data_nasc = input('DATA DE NASCIMENTO (DDMMAAAA): ')
